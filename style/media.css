@@ -1,0 +1,58 @@
+@media screen and (max-width:800px){
+  .footer-top{
+    display: flex;
+    flex-direction: column;
+  }
+  
+}
+
+@media screen and (max-width: 1024px) {
+   
+    .hero-text ,.hero-image{
+    width:100%;
+    }
+
+    .latest-articles, .authors-all-cards, .community-middle {
+    flex-direction: column;
+    }
+
+    .latest-articles-left-section, .latest-articles-right-section{
+    width:100%;
+    }
+
+    .author-card, .community-left-section, .community-right-section{
+    width: 100%;
+    }
+
+
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1279px) {
+  .authors-all-cards {
+    flex-direction: row;
+      flex-wrap: wrap;
+    }
+
+    .author-card{
+        width: 48%;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    .container{
+            padding-inline: 30px;
+        }
+
+    .footer-bottom-details{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap; 
+        text-align: center;
+
+    }
+    .footer-bottom-details div{
+        padding-top: 20px;
+        align-content: center;
+        justify-content: center;
+    }
+}

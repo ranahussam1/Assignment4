@@ -1,0 +1,75 @@
+body {
+    font-family: 'Exo', sans-serif;
+    border:2px solid black
+}
+html{
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+  min-height: 2000px;
+
+}
+
+.container{
+    width: 100%;
+    max-width: 1200px;  
+    margin: 0 auto;
+}
+
+button{
+    font-family: 'Exo', sans-serif;
+}
+.div img{
+    width: 100%;
+}
+.float-left{
+    float: left;
+}
+.float-right{
+    float: right;
+}
+.clear{
+    clear:both;
+}
+a {
+    text-decoration: none;
+    color:black
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.font-color-red{
+    color:#E7000B;
+}
+.font-color-review{
+    color:#FF6900;
+}
+
+.font-color-another-red{
+    color:#FB2C36
+}
+
+.font-color-blue{
+    color:#155DFC;
+}
+
+.font-color-purple{
+    color:#AD46FF;
+}
+/*=================================================================================*/
+
+/*============================================================================*/
+
+/*====================================================================================*/
+
+
+
+/*===========================================================================*/

@@ -1,0 +1,165 @@
+.community-section{
+    background-color: #F5F5F5;
+    padding-block: 80px;
+}
+
+.community-section .black-line{
+transform: rotateZ(-2deg);
+}
+
+.community-middle{
+    display: flex;
+    gap:40px
+}
+.community-left-section{
+    width: 50%;
+}
+.community-left-section h4{
+    font-size: 35px;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.community-left-section p{
+    background-color: white;
+    border: 2px solid black;
+    width: 96%;
+    padding:15px 15px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.8;
+    box-shadow: 3px 3px black;
+}
+
+.community-features{
+    margin-block: 30px;
+}
+
+.each-feature{
+    display: flex;
+    gap:10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+.each-feature div{
+    border: 2px solid black;
+    color:white;
+    font-size: 20px;
+    padding: 12px 10px;
+    
+}
+.each-feature span{
+    font-size: 18px;
+    font-weight: 550;
+}
+
+.community-features .each-feature:nth-child(1) > div{
+    background-color:#FB2C36;
+}
+.community-features .each-feature:nth-child(2) > div{
+    background-color:#2B7FFF;
+}
+.community-features .each-feature:nth-child(3) > div{
+    background-color:#AD46FF;
+}
+.community-features .each-feature:nth-child(4) > div{
+    background-color:#00C951;
+}
+
+.join-now button{
+    background-color: black;
+    padding:25px 40px;
+    color:white;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+
+.join-now{
+    position: relative;
+    width: fit-content;
+    margin-block: 50px;
+}
+.join-now button{
+    background-color: black;
+    color:white;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 25px 60px;
+    z-index:3;
+    position: relative; 
+    transition: translate 0.3s;
+    cursor: pointer;
+    justify-self: center;    
+}
+
+.join-now::before{
+    content:"";
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0);
+    z-index: 0;
+}
+.join-now button:hover{
+    translate: 4px 4px;
+}
+
+.community-right-section{
+    width: 50%;
+    background-color: white;
+    padding:40px 40px;
+    border:4px solid black;
+    box-shadow: 6px 6px black;
+}
+
+.community-right-section h4{
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+.community-reviews{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+.community-reviews .review-card:nth-child(1){
+    background-color: #FEF2F2;
+}
+.community-reviews .review-card:nth-child(2){
+    background-color: #EFF6FF;
+}
+.community-reviews .review-card:nth-child(3){
+    background-color: #FAF5FF;
+}
+.review-card{
+    border:2px solid black;
+    padding:20px 20px;
+}
+.review-card p{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.review-author{
+    display: flex;
+    align-items: center;
+    gap:15px;
+    margin-top:20px ;
+}
+.review-author img{
+    width: 10%;
+    border:2px solid black;
+}
+
+.review-author-info h5{
+    font-size: 17px;
+}
+
+.review-author-info p{
+    font-size: 14px;
+    font-weight: lighter;
+    color:#6E526C;
+}

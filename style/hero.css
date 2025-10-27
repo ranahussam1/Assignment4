@@ -1,0 +1,137 @@
+
+.hero-section{
+    background-color: #FFF085;
+    padding-top: 120px;
+    padding-bottom: 50px;
+    border-bottom: 4px solid black;
+}
+.hero-text{
+    float:left;
+    width:45%
+}
+
+.trending-now{
+    background-color: black;
+    color:white;
+    width:170px;
+    padding:10px 15px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    font-size: 14px;
+    transform: rotateZ(-3deg);
+    box-shadow: 4px 4px 1px 1px black;
+    
+}
+
+.hero-text h2{
+    font-size: 70px;
+    font-weight: 900;
+    text-shadow: 3px 3px black;
+}
+
+
+.hero-text p{
+    background-color: white;
+    font-size: 24px;
+    padding: 10px 12px;
+    border: 2px solid black;
+    box-shadow: 4px 4px black;
+    margin-block: 30px;
+}
+.hero-buttons{
+    display: flex;
+    gap:10px
+}
+
+.start-reading{
+    position: relative;
+}
+.start-reading button{
+    background-color: black;
+    color:white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 20px 30px;
+    z-index:3;
+    position: relative; 
+    transition: translate 0.3s;
+    cursor: pointer;
+    
+}
+.start-reading::before{
+    content:"";
+    position: absolute;
+    top: 7px;
+    left: 7px;
+    width: 100%;
+    height: 95%;
+    background-color: rgba(0, 0, 0);
+    z-index: 0;
+}
+.start-reading button:hover{
+    translate: 7px 7px;
+}
+
+
+.watch-intro{
+    position: relative;
+}
+.watch-intro button{
+    background-color: white;
+    color:black;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 18px 60px;
+    border: 4px solid black;
+    z-index:3;
+    position: relative; 
+    transition: translate 0.3s; 
+    cursor: pointer; 
+}
+
+.watch-intro::before{
+    content:"";
+    position: absolute;
+    top: 7px;
+    left: 7px;
+    width: 100%;
+    height: 95%;
+    background-color: rgba(0, 0, 0);
+    z-index: 0;
+}
+.watch-intro button:hover{
+    translate: 7px 7px;
+}
+
+.hero-image{
+    float:right;
+    width:50%;
+    position: relative;
+    transform: rotateZ(2deg); 
+}
+.hero-img img{
+    width:100%;
+    height: 375px;
+    border: 4px solid black;
+    object-fit: cover;
+    box-shadow: 4px 4px black; 
+    margin-top: 100px;
+   transition: translate 0.3s;
+}
+.hero-image img:hover{
+    translate: -3px -3px;
+}
+.hero-featured{
+    position: absolute;
+    top: 80px;
+    right: 0px;
+    background-color: #FB2C36;
+    color:white;
+    padding: 10px 15px;
+    font-weight: bold;
+    border: 3px solid black;
+     transform: rotateZ(10deg);
+     box-shadow: 4px 4px black; 
+}
+
+

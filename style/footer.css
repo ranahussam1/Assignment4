@@ -1,0 +1,121 @@
+.footer-section{
+    background-color: black;
+    color:white;
+    padding-block:80px;
+}
+
+.footer-top{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    align-items: flex-start;
+    gap:40px;
+    margin-bottom: 50px; 
+}
+
+.footer-top-left{
+    flex:2;
+}
+.footer-top-middle{
+    flex:1;
+}
+.footer-top-right{
+   flex:2;
+}
+
+.the-ux-review{
+    display: flex;
+    align-items: center;
+    gap:15px;
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.pen-icon{
+    background-color: white;
+    color:black;
+    padding:15px 15px;
+    font-size: 24px;
+}
+.footer-top p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.footer-top h4{
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.footer-top-middle li{
+    margin-block: 20px;
+}
+.footer-top-middle a{
+    color:white;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+
+.subscribe-email{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap:20px;
+    
+}
+.subscribe-email input{
+    background-color: black;
+    font-size: 18px;
+    padding: 20px 15px;
+    border: 2px solid white;
+    font-weight: bold;
+    color:white;
+}
+
+.subscribe-email input::placeholder{
+    color:#A1A1A1;
+}
+
+
+.subscribe-email button{
+    background-color: #FFDF20;
+    font-size: 18px;
+    padding-block: 18px;
+    border:0;
+    border-right: 4px solid #CA9F00;
+    border-bottom: 4px solid #CA9F00;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.subscribe-email button:hover{
+    transform: translate(2px,2px);
+    background-color: #FDC700;
+}
+
+.footer-bottom{
+    border-top: 5px solid white;
+}
+
+.footer-bottom-details{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-weight: bold;
+}
+.footer-bottom-details p{
+    font-size: 18px;
+}
+.footer-bottom-details a{
+    color:white;
+    font-weight: bold;
+}
+
+.footer-bottom-details div{
+    display: flex;
+    gap:30px
+}

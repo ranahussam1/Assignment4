@@ -1,0 +1,52 @@
+
+.navbar-section{
+    background-color: #FFF085;
+}
+.navbar-container{
+    margin-inline: 10%;
+    padding-top: 20px;
+     
+}
+.navbar{
+    position: fixed;
+    display:flex;
+    width: 80%;
+    justify-content: space-between;
+    border: 2px solid black;
+    background-color: white;
+    border-radius: 15px;
+    padding:10px 15px;
+    align-items: center;  
+    z-index: 9999; 
+}
+
+.ux-review{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.subscribe-now button{
+    background-color: #FFD15B;
+    padding:10px 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: translate 0.2s;
+}
+
+.subscribe-now button:hover{
+    translate: 5px 2px;
+}
+.navbar-links{
+    font-size: small;
+    font-weight: bold;
+}
+.navbar-links li a{
+    padding-inline: 20px;
+}
+.navbar-links li a:hover{
+    color:#FF7A50;
+}
+.navbar-links .fa-star{
+    color:#D1D5DC;
+}
